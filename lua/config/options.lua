@@ -3,7 +3,7 @@
 -- Add any additional options here
 
 vim.opt.background = "dark"
-vim.g.material_theme_style = "darker"
+vim.g.material_style = "darker"
 vim.g.material_terminal_italics = 1
 
 vim.g.code_action_menu_window_border = "single"

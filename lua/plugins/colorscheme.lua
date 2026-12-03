@@ -29,11 +29,21 @@ return {
         types = {},
       },
       plugins = {
+        "blink",
         "dap",
         "dashboard",
+        "flash",
         "gitsigns",
+        "hop",
+        "mini",
+        "neo-tree",
+        "neotest",
+        "noice",
+        "nvim-cmp",
         "nvim-web-devicons",
         "telescope",
+        "trouble",
+        "which-key",
       },
       disable = {
         colored_cursor = false,
@@ -48,6 +58,10 @@ return {
       },
       lualine_style = "default",
       async_loading = true,
+      custom_highlights = {
+        StatusLine = { fg = "#b0bec5", bg = "#212121" },
+        StatusLineNC = { fg = "#474747", bg = "#212121" },
+      },
     },
   },
   {
